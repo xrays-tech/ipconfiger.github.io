@@ -1,0 +1,116 @@
+══════════════════════════════════════════════════════════════════════════════
+  ALEXANDER LI  ·  Ming Li
+  Rust Engineer · AI Infrastructure Builder
+  LLM Token Factories & GPU Compute
+══════════════════════════════════════════════════════════════════════════════
+
+  Chengdu, China  ·  born 1981
+  GitHub   https://github.com/ipconfiger
+  Website  https://alexli.eu.org/
+
+  ── PROFILE ─────────────────────────────────────────────────────────────────
+
+  Software engineer and technical leader with 21+ years of experience — from
+  telecom portals and sports platforms to LLM infrastructure. Today I build
+  high-performance systems in Rust: LLM inference routing, RDMA storage
+  engines, distributed backends and AI coding agents. Technically bilingual —
+  Rust, Python and TypeScript today; C#, Swift and Objective-C in a past life.
+
+  Current focus: LLM token infrastructure, GPU compute, inference-engine
+  KV-cache optimization, and document-driven development for AI coding agents.
+
+  Education  Chengdu University of IT · class of 2004
+
+  ── SKILLS ──────────────────────────────────────────────────────────────────
+
+  Primary     Rust · Python · TypeScript · Dart
+  Previous    C# · Swift · Objective-C · Blockchain
+  Focus       LLM inference routing · RDMA / high-performance storage ·
+              distributed systems · IoT platforms · AI agents & coding tools ·
+              mobile & web platforms
+
+  ── EXPERIENCE ──────────────────────────────────────────────────────────────
+
+  2016 — PRESENT
+  Engineer — 帝欧水华集团 · 水华云擎 → 水华云澈
+  Building LLM token infrastructure and GPU rental products across two
+  subsidiaries of 帝欧水华集团.
+    • May 2016 — joined 水华云擎 to lead the token factory project
+      token.yunqingdata.com (https://token.yunqingdata.com)
+    • Sep 2016 — moved to the newly founded 水华云澈 to lead the do.top
+      GPU card rental platform (https://do.top)
+    • Concurrently responsible for KV-cache optimization in the Yunqing
+      token factory's inference engine
+
+  2020 — PRESENT
+  Freelancer — Independent · AI Systems & Infrastructure
+  Independent engineer focused on AI infrastructure and coding agents —
+  everything from LLM inference routing to memory plugins for agentic
+  development.
+    • Document-driven development guide for AI coding agents (ddd-tool)
+    • AI long-term memory plugin for coding agents
+    • AI agent for maintenance systems · AI livestock management
+      (object detection)
+    • Stock analysis system · IoT platform (links.xrays.tech) · church IM app
+
+  2015 — 2019
+  Co-founder — Startup · Smart Logistics on Blockchain
+  Founded a startup building blockchain-based smart logistics with partners.
+  The business was closed due to the COVID-19 pandemic.
+
+  2011 — 2015
+  Technical Leader — Codoon (codoon.com)
+  Led technology for one of China's largest sports & fitness platforms.
+    • Portal site & sports community site
+    • Running tracking app
+    • Fitness wristband hardware
+
+  2008 — 2010
+  Developer — SYNNEX China
+  Built a distributed order entry system for one of the world's largest IT
+  supply-chain companies.
+
+  2005 — 2008
+  Developer — GHCA · Joint Venture of CA (Computer Associates)
+  Delivered core systems for Sichuan Telecom.
+    • SP-Portal of Sichuan Telecom
+    • NGOS of Sichuan Telecom
+
+  ── OPEN SOURCE (PINNED) ────────────────────────────────────────────────────
+
+  hydra        High performance AI model routing server.
+  rdmas        RDMA storage engine implemented in Rust.
+  vast         Very fast internal IM (instant messaging).
+  ForceLoop    A LLM coding loop.
+  rectifiers   Cache-aware routing and orchestration layer for multi-GPU
+               LLM inference.
+  Defing       The foundation of distributed configuration management in Rust.
+
+  All repositories: https://github.com/ipconfiger
+
+  ── SELECTED WORK ───────────────────────────────────────────────────────────
+
+  ddd-tool          Document-driven development guide and tooling for AI
+                    coding agents.  https://github.com/ipconfiger/ddd-tool
+  Token Factory     LLM token factory project.  https://token.yunqingdata.com
+  do.top            GPU card rental platform.  https://do.top
+  Stock Analysis    Custom analysis platform for a friend's stock trading
+                    company.
+  App Church        IM application for churches in the United States.
+  IoT System        Internet-of-things platform — https://links.xrays.tech/
+  AI Livestock      Object-detection based AI system for livestock management.
+  AI Maintenance    Intelligent agent for industrial / equipment maintenance.
+  AI Memory Plugin  Persistent memory plugin for coding agents — context that
+                    survives across sessions.
+
+  ── CONTACT ─────────────────────────────────────────────────────────────────
+
+  GitHub   https://github.com/ipconfiger
+  Website  https://alexli.eu.org/
+
+  Open to freelance projects around Rust, LLM inference infrastructure,
+  distributed systems and AI tooling. The fastest way to reach me is GitHub.
+
+══════════════════════════════════════════════════════════════════════════════
+  Alexander Li · Chengdu, China · https://alexli.eu.org/
+══════════════════════════════════════════════════════════════════════════════
